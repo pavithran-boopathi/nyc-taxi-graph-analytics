@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Data and local artefacts
+*.parquet
+*.csv
+data/
+
+# Secrets and editor files
+.env
+.DS_Store
+.idea/
+.vscode/
